@@ -6,6 +6,27 @@ A Python-first, production-minded natural-language analytics API. It converts ap
 
 > This is intentionally not a demo that executes arbitrary LLM-generated SQL. It demonstrates the safer control plane needed before introducing an LLM in an enterprise analytics workflow.
 
+## Demo
+
+![Enterprise Text-to-SQL demo](assets/demo/demo.gif)
+
+A question becomes a parameterized query and a result. A request to drop a table is refused.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![The query, its parameters and the result.](assets/demo/output-1.png)
+
+*The query, its parameters and the result.*
+
+![Unsafe request refused, and 4 of 4 evaluation cases pass.](assets/demo/output-2.png)
+
+*Unsafe request refused, and 4 of 4 evaluation cases pass.*
+
+</details>
+
 ## Why this project matters
 
 Text-to-SQL is useful, but unrestricted SQL generation creates security and reliability risks. This project shows how to build a safe first version:
